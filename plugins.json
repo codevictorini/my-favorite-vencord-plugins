@@ -5,7 +5,9 @@
         "useQuickCss": true,
         "themeLinks": [],
         "eagerPatches": false,
-        "enabledThemes": [],
+        "enabledThemes": [
+            "Ryoku, ink and paper..theme.css"
+        ],
         "enableReactDevtools": false,
         "frameless": false,
         "transparent": false,
@@ -15,7 +17,7 @@
         "winNativeTitleBar": false,
         "plugins": {
             "ChatInputButtonAPI": {
-                "enabled": false
+                "enabled": true
             },
             "CommandsAPI": {
                 "enabled": true
@@ -111,7 +113,7 @@
                 "enabled": false
             },
             "ClientTheme": {
-                "enabled": true,
+                "enabled": false,
                 "color": "3a483d"
             },
             "ColorSighted": {
@@ -194,10 +196,10 @@
                 "enabled": false
             },
             "ForceOwnerCrown": {
-                "enabled": false
+                "enabled": true
             },
             "FriendInvites": {
-                "enabled": false
+                "enabled": true
             },
             "FullSearchContext": {
                 "enabled": false
@@ -218,7 +220,7 @@
                 "enabled": false
             },
             "iLoveSpam": {
-                "enabled": false
+                "enabled": true
             },
             "IgnoreActivities": {
                 "enabled": false
@@ -231,7 +233,11 @@
                 "enabled": false
             },
             "ImageZoom": {
-                "enabled": true
+                "enabled": true,
+                "size": 100,
+                "zoom": 2,
+                "nearestNeighbour": false,
+                "square": false
             },
             "ImplicitRelationships": {
                 "enabled": false
@@ -249,7 +255,8 @@
                 "enabled": false
             },
             "MentionAvatars": {
-                "enabled": false
+                "enabled": true,
+                "showAtSymbol": true
             },
             "MessageClickActions": {
                 "enabled": true,
@@ -483,7 +490,13 @@
                 "enabled": false
             },
             "Translate": {
-                "enabled": false
+                "enabled": true,
+                "autoTranslate": false,
+                "receivedInput": "auto",
+                "service": "google",
+                "receivedOutput": "en",
+                "sentInput": "auto",
+                "sentOutput": "en"
             },
             "TypingIndicator": {
                 "enabled": false
@@ -507,7 +520,9 @@
                 "enabled": false
             },
             "USRBG": {
-                "enabled": false
+                "enabled": false,
+                "nitroFirst": true,
+                "voiceBackground": true
             },
             "ValidReply": {
                 "enabled": false
@@ -596,7 +611,7 @@
                 "enabled": true
             },
             "ExpressionManager": {
-                "enabled": false
+                "enabled": true
             },
             "BetterSearch": {
                 "enabled": false
@@ -605,7 +620,7 @@
                 "enabled": false
             },
             "EditUsers": {
-                "enabled": false
+                "enabled": true
             },
             "JumpToTop": {
                 "enabled": false
@@ -628,7 +643,7 @@
             "authenticated": false,
             "url": "https://api.vencord.dev/",
             "settingsSync": false,
-            "settingsSyncVersion": 1797067067331
+            "settingsSyncVersion": 1797069128549
         },
         "nativeTitleBar": false,
         "disableBackgroundOptimization": true
