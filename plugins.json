@@ -372,7 +372,7 @@
                 "enabled": false
             },
             "PlainFolderIcon": {
-                "enabled": false
+                "enabled": true
             },
             "PlatformIndicators": {
                 "enabled": false
@@ -643,7 +643,7 @@
             "authenticated": false,
             "url": "https://api.vencord.dev/",
             "settingsSync": false,
-            "settingsSyncVersion": 1797069128549
+            "settingsSyncVersion": 1797069531340
         },
         "nativeTitleBar": false,
         "disableBackgroundOptimization": true
